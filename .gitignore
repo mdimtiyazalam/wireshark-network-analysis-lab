@@ -1,0 +1,22 @@
+# Original packet captures kept locally
+/captures/03-tcp-traffic-capture.pcapng
+/captures/02-dns-tunneling.pcap
+
+# Captures pending privacy review
+/captures/01-initial-network-capture.pcapng
+/captures/02-normal-dns-capture.pcapng
+/captures/04-filtered-tcp-stream.pcapng
+/captures/04-filtered-tcp-stream.pcap
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Editor settings
+.vscode/
